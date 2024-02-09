@@ -41,10 +41,24 @@ Configurations found in [`jest.config.js`][jest-file].
 TypeScript compiler. Configurations found in [`tsconfig.json`][tsconfig-file].
 
 ## Rollup
+JavaScript bundler used to combine and format the project into a single file. Configurations found in [`rollup.config.js`][rollup-file].
+
+## `scripts/buildRelease.js`
+Copy and rename the Rollup bundle to `script.user.js` and create `script.meta.js`.
+
+## npm-watch
+Rebuild when files change. Used in conjunction with a local server to enable live editing.
+
+## http-server
+Serve files in the release directory with a local server. Used in conjunction with a watch build to enable live editing.
+
+## Minisign
+A simple asymmetric key signing tool because PGP is overkill.
 
 [cd-file]: ../blob/mainline/.github/workflows/cd.yml
 [ci-file]: ../blob/mainline/.github/workflows/ci.yml
 [eslint-file]: ../blob/mainline/.eslintrc.cjs
 [jest-file]: ../blob/mainline/jest.config.js
+[rollup-file]: ../blob/mainline/rollup.config.js
 [tsconfig-file]: ../blob/mainline/tsconfig.json
 [ts-jest-link]: https://www.npmjs.com/package/ts-jest
