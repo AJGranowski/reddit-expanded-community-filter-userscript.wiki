@@ -55,6 +55,10 @@ Serve files in the release directory with a local server. Used in conjunction wi
 ## Minisign
 A simple asymmetric key signing tool because PGP is overkill.
 
+## `scripts/verifyDeploy.js`
+* Verify that the version in `script.user.js` matches the version in `script.meta.js`.
+* Compare the `script.user.js` version and the version found at the update URL, and fail if the `script.user.js` version is equal or less than the remote version.
+
 [cd-file]: ../blob/mainline/.github/workflows/cd.yml
 [ci-file]: ../blob/mainline/.github/workflows/ci.yml
 [eslint-file]: ../blob/mainline/.eslintrc.cjs
