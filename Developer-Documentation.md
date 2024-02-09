@@ -29,5 +29,5 @@ Reading and writing `node_modules` with Docker is really slow on Windows. To inc
 #### Permissions
 Items created by rootful Docker (like file system mounts) will be owned by root on Linux systems. To get around this, toolbox creates these items itself and sets the owner to the current user. This is accomplished by reading the `volumes:` entry of the docker compose file with `yq` to create items on the host, and forward instructions to `Dockerfile` to create and own the matching items in the image. Running Docker in a rootless context also works.
 
-[cd-file]: ../.github/workflows/cd.yml
-[ci-file]: ../.github/workflows/ci.yml
+[cd-file]: ../blob/mainline/.github/workflows/cd.yml
+[ci-file]: ../blob/mainline/.github/workflows/ci.yml
