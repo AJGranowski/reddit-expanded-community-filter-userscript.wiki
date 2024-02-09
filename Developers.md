@@ -43,7 +43,7 @@ Enable debug mode by clicking **`Enable Debug Mode`** from the userscript menu. 
 
 ----
 
-# [Developer Documentation](../Developer-Documentation)
+# [Developer Documentation](Developer-Documentation)
 
 [contributing-link]: https://github.com/AJGranowski/reddit-expanded-community-filter-userscript/blob/mainline/CONTRIBUTING.md
 [docker-linux-link]: https://docs.docker.com/engine/install/#server
