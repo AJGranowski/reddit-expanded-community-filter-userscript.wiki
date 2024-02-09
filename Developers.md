@@ -40,6 +40,11 @@ The userscript will be located at `build/release/script.user.js` once the build 
 
 Enable debug mode by clicking **`Enable Debug Mode`** from the userscript menu. Muted posts will appear with a dashed red border, and extra information will be printed to the web console. To view console messages, open the [web console][open-console-instructions-link] and filter by `Reddit expanded community filter.user.js`.
 
+
+----
+
+# [Developer Documentation](../Developer-Documentation)
+
 [contributing-link]: https://github.com/AJGranowski/reddit-expanded-community-filter-userscript/blob/mainline/CONTRIBUTING.md
 [docker-linux-link]: https://docs.docker.com/engine/install/#server
 [open-console-instructions-link]: https://appuals.com/open-browser-console/
