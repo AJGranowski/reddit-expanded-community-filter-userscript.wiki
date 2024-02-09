@@ -1,6 +1,6 @@
 Contributions are greatly appreciated! Read our [contributing guidelines][contributing-link] and feel free to get started.
 
-# Building from Source
+# Getting Started
 
 ## Prerequisites
 
