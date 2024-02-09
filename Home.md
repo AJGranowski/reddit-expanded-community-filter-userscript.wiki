@@ -1,5 +1,6 @@
-### [Users][user-index-link]
-### [Developers][developer-index-link]
+[**User Documentation**][user-index-link]
 
-[developer-index-link]: developer/index
-[user-index-link]: user/index
+[**Developer Documentation**][developer-index-link]
+
+[developer-index-link]: Developers
+[user-index-link]: Users
